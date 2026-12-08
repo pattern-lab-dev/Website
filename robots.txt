@@ -1,5 +1,5 @@
 # ==================================================
-# 1. WHITELIST: ERLAUBTE BOTS (SUCHE & GEMINI)
+# 1. WHITELIST: ERLAUBTE BOTS (SUCHE)
 # ==================================================
 
 User-agent: Googlebot
@@ -34,6 +34,12 @@ Disallow: /
 User-agent: claude-web
 Disallow: /
 
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
 # Meta (Llama, Meta AI, Instagram/FB Scraper)
 User-agent: Meta-ExternalAgent
 Disallow: /
@@ -44,6 +50,9 @@ Disallow: /
 
 # Perplexity AI
 User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Perplexity-User
 Disallow: /
 
 # Apple Intelligence (Training-Bot)
