@@ -18,6 +18,9 @@ Disallow: /
 # 2. BLACKLIST: EXPLIZIT VERBOTENE KI-CRAWLER (ALLE VARIANTEN)
 # ==================================================
 
+User-agent: __usage_ai-training
+Disallow: /
+
 # OpenAI (ChatGPT, GPT-4, SearchGPT)
 User-agent: GPTBot
 Disallow: /
